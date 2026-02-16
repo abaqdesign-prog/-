@@ -1,0 +1,1508 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عبق الفن - رمضان للأطفال 🌙</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+        body {
+            box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(0.8); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes bounce-soft {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        .star {
+            animation: twinkle 2s ease-in-out infinite;
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .bounce-animation {
+            animation: bounce-soft 2s ease-in-out infinite;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px) scale(1.02);
+        }
+        
+        .nav-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        .day-cell {
+            transition: all 0.2s ease;
+        }
+        
+        .day-cell:hover {
+            transform: scale(1.1);
+        }
+        
+        .activity-card {
+            transition: all 0.3s ease;
+        }
+        
+        .activity-card:hover {
+            transform: rotate(-2deg) scale(1.05);
+        }
+        
+        .dua-card {
+            transition: all 0.3s ease;
+        }
+        
+        .dua-card:hover {
+            box-shadow: 0 10px 40px rgba(139, 92, 246, 0.3);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #fef3c7;
+            border-radius: 10px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #f59e0b, #8b5cf6);
+            border-radius: 10px;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full overflow-auto">
+  <div id="app" class="min-h-full w-full" style="background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);"><!-- النجوم المتلألئة -->
+   <div class="fixed inset-0 pointer-events-none overflow-hidden">
+    <div class="star absolute top-10 left-10 text-4xl" style="animation-delay: 0s;">
+     ⭐
+    </div>
+    <div class="star absolute top-20 right-20 text-3xl" style="animation-delay: 0.5s;">
+     ✨
+    </div>
+    <div class="star absolute top-32 left-1/4 text-2xl" style="animation-delay: 1s;">
+     ⭐
+    </div>
+    <div class="star absolute top-16 right-1/3 text-3xl" style="animation-delay: 1.5s;">
+     ✨
+    </div>
+    <div class="star absolute top-40 left-1/2 text-2xl" style="animation-delay: 0.3s;">
+     ⭐
+    </div>
+    <div class="star absolute top-8 right-1/4 text-4xl" style="animation-delay: 0.8s;">
+     ✨
+    </div>
+   </div><!-- الهيدر -->
+   <header class="relative z-10 py-6 px-4">
+    <div class="max-w-6xl mx-auto">
+     <div class="flex flex-col md:flex-row items-center justify-between gap-4"><!-- اللوغو -->
+      <div class="flex items-center gap-3">
+       <div class="w-16 h-16 md:w-20 md:h-20 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center shadow-lg float-animation"><span class="text-3xl md:text-4xl">🎨</span>
+       </div>
+       <div class="text-center md:text-right">
+        <h2 class="text-xl md:text-2xl font-bold text-amber-400">عبق الفن</h2>
+        <p class="text-xs md:text-sm text-amber-200">للتصميم والبرمجة</p>
+       </div>
+      </div><!-- العنوان الرئيسي -->
+      <div class="text-center">
+       <div class="relative inline-block">
+        <h1 id="main-title" class="text-4xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-400 to-orange-400 drop-shadow-lg">رمضان كريم</h1>
+        <div class="absolute -top-4 -right-4 text-4xl float-animation">
+         🌙
+        </div>
+        <div class="absolute -top-2 -left-4 text-3xl float-animation" style="animation-delay: 0.5s;">
+         ✨
+        </div>
+       </div>
+       <p id="welcome-text" class="text-lg md:text-xl text-amber-200 mt-2">أهلاً بكم يا أصدقائي الصغار! 💖</p>
+      </div><!-- أيقونات -->
+      <div class="flex gap-3">
+       <div class="w-12 h-12 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center bounce-animation"><span class="text-2xl">🕌</span>
+       </div>
+       <div class="w-12 h-12 rounded-full bg-gradient-to-br from-emerald-500 to-teal-500 flex items-center justify-center bounce-animation" style="animation-delay: 0.3s;"><span class="text-2xl">📿</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </header><!-- شريط التنقل -->
+   <nav class="relative z-10 py-4 px-4">
+    <div class="max-w-4xl mx-auto">
+     <div class="flex flex-wrap justify-center gap-3"><button onclick="showSection('calendar')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>📅</span> التقويم </button> <button onclick="showSection('activities')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>🎯</span> نشاطات </button> <button onclick="showSection('duas')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>🤲</span> أدعية </button> <button onclick="showSection('coloring')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-violet-500 to-purple-600 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>🎨</span> تلوين </button> <button onclick="showSection('stories')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>📚</span> قصص الأنبياء </button> <button onclick="showSection('games')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-yellow-500 to-amber-600 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>🎮</span> ألعاب وألغاز </button> <button onclick="showSection('prayer')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-teal-500 to-cyan-600 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>🕌</span> مواقيت الصلاة </button> <button onclick="showSection('quran')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-green-600 to-emerald-700 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>📖</span> القرآن الكريم </button> <button onclick="showSection('athkar')" class="nav-btn px-6 py-3 rounded-full bg-gradient-to-r from-indigo-600 to-blue-700 text-white font-bold text-lg shadow-lg flex items-center gap-2"> <span>✨</span> الأذكار </button>
+     </div>
+    </div>
+   </nav><!-- المحتوى الرئيسي -->
+   <main class="relative z-10 px-4 pb-8"><!-- قسم التقويم -->
+    <section id="calendar-section" class="max-w-5xl mx-auto mb-8">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <div class="text-center mb-6">
+       <h3 class="text-3xl md:text-4xl font-bold text-amber-400 flex items-center justify-center gap-3"><span>📅</span> تقويم رمضان 2026 <span>🌙</span></h3>
+       <p class="text-amber-200 mt-2">17 فبراير - 18 مارس 2026</p>
+      </div><!-- أيام الأسبوع -->
+      <div class="grid grid-cols-7 gap-2 mb-4">
+       <div class="text-center py-2 rounded-lg bg-purple-600/50 text-white font-bold text-sm">
+        الأحد
+       </div>
+       <div class="text-center py-2 rounded-lg bg-purple-600/50 text-white font-bold text-sm">
+        الإثنين
+       </div>
+       <div class="text-center py-2 rounded-lg bg-purple-600/50 text-white font-bold text-sm">
+        الثلاثاء
+       </div>
+       <div class="text-center py-2 rounded-lg bg-purple-600/50 text-white font-bold text-sm">
+        الأربعاء
+       </div>
+       <div class="text-center py-2 rounded-lg bg-purple-600/50 text-white font-bold text-sm">
+        الخميس
+       </div>
+       <div class="text-center py-2 rounded-lg bg-purple-600/50 text-white font-bold text-sm">
+        الجمعة
+       </div>
+       <div class="text-center py-2 rounded-lg bg-purple-600/50 text-white font-bold text-sm">
+        السبت
+       </div>
+      </div><!-- أيام الشهر -->
+      <div id="calendar-grid" class="grid grid-cols-7 gap-2"><!-- سيتم ملؤها بواسطة JavaScript -->
+      </div><!-- عداد الأيام -->
+      <div class="mt-6 text-center">
+       <div class="inline-block bg-gradient-to-r from-amber-400 to-orange-500 rounded-2xl px-8 py-4 shadow-lg">
+        <p class="text-white text-lg">الأيام المكتملة</p>
+        <p id="completed-days" class="text-4xl font-bold text-white">0 / 30</p>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم النشاطات -->
+    <section id="activities-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-pink-400 mb-8 flex items-center justify-center gap-3"><span>🎯</span> نشاطات رمضان <span>🎉</span></h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"><!-- نش  ط 1 -->
+       <div class="activity-card bg-gradient-to-br from-pink-500 to-rose-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="10">
+        <div class="text-6xl text-center mb-4">
+         🍽️
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">ساعد في تحضير الإفطار</h4>
+        <p class="text-pink-100 text-center text-sm">رتب المائدة وضع الماء والتمر قبل الأذان!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 10 نقاط</span>
+        </div>
+       </div><!-- نشاط 2 -->
+       <div class="activity-card bg-gradient-to-br from-emerald-500 to-teal-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="15">
+        <div class="text-6xl text-center mb-4">
+         📖
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">اقرأ صفحة من القرآن</h4>
+        <p class="text-emerald-100 text-center text-sm">اقرأ مع بابا أو ماما صفحة كاملة بعد الإفطار!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 15 نقاط</span>
+        </div>
+       </div><!-- نشاط 3 -->
+       <div class="activity-card bg-gradient-to-br from-amber-500 to-orange-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="20">
+        <div class="text-6xl text-center mb-4">
+         🎁
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">تبرع بألعابك القديمة</h4>
+        <p class="text-amber-100 text-center text-sm">اجمع ألعاباً نظيفة وأعطها للأطفال المحتاجين!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 20 نقاط</span>
+        </div>
+       </div><!-- نشاط 4 -->
+       <div class="activity-card bg-gradient-to-br from-violet-500 to-purple-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="25">
+        <div class="text-6xl text-center mb-4">
+         🕌
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">صلِّ التراويح في المسجد</h4>
+        <p class="text-violet-100 text-center text-sm">اذهب مع العائلة لصلاة التراويح!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 25 نقاط</span>
+        </div>
+       </div><!-- نشاط 5 -->
+       <div class="activity-card bg-gradient-to-br from-cyan-500 to-blue-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="15">
+        <div class="text-6xl text-center mb-4">
+         🌙
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">استيقظ للسحور</h4>
+        <p class="text-cyan-100 text-center text-sm">استيقظ باكراً وتناول السحور مع العائلة!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 15 نقاط</span>
+        </div>
+       </div><!-- نشاط 6 -->
+       <div class="activity-card bg-gradient-to-br from-red-500 to-pink-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="10">
+        <div class="text-6xl text-center mb-4">
+         ❤️
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">كن لطيفاً مع الجميع</h4>
+        <p class="text-red-100 text-center text-sm">ابتسم وساعد إخوتك و  ل كلمة طيبة!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 10 نقاط</span>
+        </div>
+       </div><!-- نشاط 7 -->
+       <div class="activity-card bg-gradient-to-br from-indigo-500 to-blue-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="20">
+        <div class="text-6xl text-center mb-4">
+         💰
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">وفّر من مصروفك</h4>
+        <p class="text-indigo-100 text-center text-sm">احفظ جزءاً من مصروفك لإعطائه للفقراء!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 20 نقاط</span>
+        </div>
+       </div><!-- نشاط 8 -->
+       <div class="activity-card bg-gradient-to-br from-lime-500 to-green-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="15">
+        <div class="text-6xl text-center mb-4">
+         🧹
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">رتب غرفتك</h4>
+        <p class="text-lime-100 text-center text-sm">اجعل غرفتك نظيفة ومرتبة كل يوم!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 15 نقاط</span>
+        </div>
+       </div><!-- نشاط 9 -->
+       <div class="activity-card bg-gradient-to-br from-fuchsia-500 to-purple-600 rounded-3xl p-6 shadow-xl cursor-pointer" data-points="25">
+        <div class="text-6xl text-center mb-4">
+         📞
+        </div>
+        <h4 class="text-xl font-bold text-white text-center mb-2">اتصل بأقاربك</h4>
+        <p class="text-fuchsia-100 text-center text-sm">اتصل بجدك وجدتك وأقاربك وقل لهم رمضان كريم!</p>
+        <div class="mt-4 flex justify-center"><span class="px-4 py-1 bg-white/20 rounded-full text-white text-sm">⭐ 25 نقاط</span>
+        </div>
+       </div>
+      </div><!-- مجموع النقاط -->
+      <div class="mt-8 text-center">
+       <div class="inline-block bg-gradient-to-r from-pink-500 to-purple-600 rounded-2xl px-8 py-4 shadow-lg">
+        <p class="text-white text-lg">مجموع نقاطك</p>
+        <p id="total-points" class="text-4xl font-bold text-white">0 ⭐</p>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم الأدعية -->
+    <section id="duas-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-emerald-400 mb-8 flex items-center justify-center gap-3"><span>🤲</span> أدعية رمضان <span>💚</span></h3>
+      <div class="space-y-6"><!-- دعاء 1 -->
+       <div class="dua-card bg-gradient-to-r from-emerald-600/80 to-teal-600/80 rounded-2xl p-6 border-r-4 border-amber-400">
+        <div class="flex items-start gap-4">
+         <div class="text-4xl">
+          🌙
+         </div>
+         <div>
+          <h4 class="text-xl font-bold text-amber-300 mb-2">دعاء رؤية الهلال</h4>
+          <p class="text-2xl text-white leading-relaxed mb-2">اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ وَالسَّلَامَةِ وَالْإِسْلَامِ</p>
+          <p class="text-emerald-200 text-sm">نق  له عند رؤية هلال رمضان</p>
+         </div>
+        </div>
+       </div><!-- دعاء 2 -->
+       <div class="dua-card bg-gradient-to-r from-purple-600/80 to-violet-600/80 rounded-2xl p-6 border-r-4 border-pink-400">
+        <div class="flex items-start gap-4">
+         <div class="text-4xl">
+          🍽️
+         </div>
+         <div>
+          <h4 class="text-xl font-bold text-pink-300 mb-2">دعاء الإفطار</h4>
+          <p class="text-2xl text-white leading-relaxed mb-2">ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللهُ</p>
+          <p class="text-purple-200 text-sm">نقوله عند ال  فطار</p>
+         </div>
+        </div>
+       </div><!-- دعاء 3 -->
+       <div class="dua-card bg-gradient-to-r from-amber-600/80 to-orange-600/80 rounded-2xl p-6 border-r-4 border-yellow-400">
+        <div class="flex items-start gap-4">
+         <div class="text-4xl">
+          ✨
+         </div>
+         <div>
+          <h4 class="text-xl font-bold text-yellow-300 mb-2">دعاء ليلة القدر</h4>
+          <p class="text-2xl text-white leading-relaxed mb-2">اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي</p>
+          <p class="text-amber-200 text-sm">نقوله في العشر الأواخر</p>
+         </div>
+        </div>
+       </div><!-- دعاء 4 -->
+       <div class="dua-card bg-gradient-to-r from-cyan-600/80 to-blue-600/80 rounded-2xl p-6 border-r-4 border-cyan-400">
+        <div class="flex items-start gap-4">
+         <div class="text-4xl">
+          🌅
+         </div>
+         <div>
+          <h4 class="text-xl font-bold text-cyan-300 mb-2">دعاء السحور</h4>
+          <p class="text-2xl text-white leading-relaxed mb-2">نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ شَهْرِ رَمَضَانَ</p>
+          <p class="text-cyan-200 text-sm">نقوله عند نية الصيام</p>
+         </div>
+        </div>
+       </div><!-- دعاء 5 -->
+       <div class="dua-card bg-gradient-to-r from-rose-600/80 to-pink-600/80 rounded-2xl p-6 border-r-4 border-rose-400">
+        <div class="flex items-start gap-4">
+         <div class="text-4xl">
+          ❤️
+         </div>
+         <div>
+          <h4 class="text-xl font-bold text-rose-300 mb-2">دعاء للوالدين</h4>
+          <p class="text-2xl text-white leading-relaxed mb-2">رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرً  </p>
+          <p class="text-rose-200 text-sm">ادعُ   بابا وماما كل يوم</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم قصص الأنبياء -->
+    <section id="stories-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-cyan-400 mb-8 flex items-center justify-center gap-3"><span>📚</span> قصص الأنبياء <span>✨</span></h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6"><!-- قصة نوح -->
+       <div class="card-hover bg-gradient-to-br from-blue-600/80 to-cyan-600/80 rounded-3xl p-6 shadow-xl border-2 border-cyan-400/30">
+        <div class="flex items-start gap-4 mb-4">
+         <div class="text-6xl">
+          🚢
+         </div>
+         <div>
+          <h4 class="text-2xl font-bold text-cyan-200 mb-2">نبي الله نوح عليه السلام</h4><span class="px-3 py-1 bg-cyan-400/30 rounded-full text-cyan-100 text-sm">السفينة والطوفان</span>
+         </div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-4 space-y-3">
+         <p class="text-white leading-relaxed">دعا نوح قومه 950 سنة ليعبدوا الله وحده، لكنهم رفضوا وسخروا منه. أمره الله ببناء سفينة كبيرة.</p>
+         <p class="text-cyan-100 leading-relaxed">حمل نوح في السفينة من كل حيوان زوجين، ومن آمن معه. جاء الطوفان العظيم وأغرق الكافرين، ونجّى الله نوحاً والمؤمنين.</p>
+         <div class="bg-cyan-500/20 rounded-lg p-3 mt-3">
+          <p class="text-cyan-200 text-sm font-bold">💡 الدرس المستفاد:</p>
+          <p class="text-white text-sm">الصبر على الدعوة إلى الله والثقة في وعده</p>
+         </div>
+        </div>
+       </div><!-- قصة إبراهيم -->
+       <div class="card-hover bg-gradient-to-br from-amber-600/80 to-orange-600/80 rounded-3xl p-6 shadow-xl border-2 border-amber-400/30">
+        <div class="flex items-start gap-4 mb-4">
+         <div class="text-6xl">
+          🕋
+         </div>
+         <div>
+          <h4 class="text-2xl font-bold text-amber-200 mb-2">نبي الله إبراهيم عليه السلام</h4><span class="px-3 py-1 bg-amber-400/30 rounded-full text-amber-100 text-sm">أبو الأنبياء</span>
+         </div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-4 space-y-3">
+         <p class="text-white leading-relaxed">كسّر إبراهيم أصنام قومه ليريهم أنها لا تنفع ولا تضر. ألقوه في النار العظيمة، فجعلها الله برداً وسلاماً عليه.</p>
+         <p class="text-amber-100 leading-relaxed">بنى إبراهيم الكعبة المشرفة مع ابنه إسماعيل، وهي أول بيت وضع للناس. كان خليل الله ومثالاً في التوحيد.</p>
+         <div class="bg-amber-500/20 rounded-lg p-3 mt-3">
+          <p class="text-amber-200 text-sm font-bold">💡 الدرس المستفاد:</p>
+          <p class="text-white text-sm">الشجاعة في قول الحق والتوكل على الله</p>
+         </div>
+        </div>
+       </div><!-- قصة يوسف -->
+       <div class="card-hover bg-gradient-to-br from-emerald-600/80 to-teal-600/80 rounded-3xl p-6 shadow-xl border-2 border-emerald-400/30">
+        <div class="flex items-start gap-4 mb-4">
+         <div class="text-6xl">
+          👑
+         </div>
+         <div>
+          <h4 class="text-2xl font-bold text-emerald-200 mb-2">نبي الله يوسف عليه السلام</h4><span class="px-3 py-1 bg-emerald-400/30 rounded-full text-emerald-100 text-sm">من البئر إلى القصر</span>
+         </div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-4 space-y-3">
+         <p class="text-white leading-relaxed">رأى يوسف رؤيا جميلة، فحسده إخوته وألقوه في بئر. بيع عبداً في مصر، لكنه صبر واتقى الله.</p>
+         <p class="text-emerald-100 leading-relaxed">فسّر رؤيا الملك وأنقذ مصر من المجاعة. أصبح عزيز مصر وغفر لإخوته. جمع الله شمل عائلته.</p>
+         <div class="bg-emerald-500/20 rounded-lg p-3 mt-3">
+          <p class="text-emerald-200 text-sm font-bold">💡 الدرس المستفاد:</p>
+          <p class="text-white text-sm">الصبر على الابتلاء والعفو عن الناس</p>
+         </div>
+        </div>
+       </div><!-- قصة موسى -->
+       <div class="card-hover bg-gradient-to-br from-purple-600/80 to-pink-600/80 rounded-3xl p-6 shadow-xl border-2 border-purple-400/30">
+        <div class="flex items-start gap-4 mb-4">
+         <div class="text-6xl">
+          🌊
+         </div>
+         <div>
+          <h4 class="text-2xl font-bold text-purple-200 mb-2">نبي الله موسى عليه السلام</h4><span class="px-3 py-1 bg-purple-400/30 rounded-full text-purple-100 text-sm">كليم الله</span>
+         </div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-4 space-y-3">
+         <p class="text-white leading-relaxed">كلّم الله موسى من الشجرة وأعطاه معجزات عظيمة. أرسله لفرعون الظالم ليدعوه للإيمان.</p>
+         <p class="text-purple-100 leading-relaxed">عندما طارده فرعون، ضرب موسى البحر بعصاه فانشق! عبر بنو إسرائيل، وغرق فرعون وجنوده.</p>
+         <div class="bg-purple-500/20 rounded-lg p-3 mt-3">
+          <p class="text-purple-200 text-sm font-bold">💡 الدرس المستفاد:</p>
+          <p class="text-white text-sm">قدرة الله العظيمة ونصره للمؤمنين</p>
+         </div>
+        </div>
+       </div><!-- قصة محمد -->
+       <div class="card-hover bg-gradient-to-br from-green-600/80 to-emerald-700/80 rounded-3xl p-6 shadow-xl border-2 border-green-400/30 md:col-span-2">
+        <div class="flex items-start gap-4 mb-4">
+         <div class="text-6xl">
+          ☪️
+         </div>
+         <div>
+          <h4 class="text-2xl font-bold text-green-200 mb-2">نبينا محمد صلى الله عليه وسلم</h4><span class="px-3 py-1 bg-green-400/30 rounded-full text-green-100 text-sm">خاتم الأنبياء والمرسلين</span>
+         </div>
+        </div>
+        <div class="bg-white/10 rounded-xl p-4 space-y-3">
+         <p class="text-white leading-relaxed">كان النبي محمد أفضل الناس خُلقاً، يُلقّب بالصادق الأمين. نزل عليه القرآن في غار حراء وهو يتعبد.</p>
+         <p class="text-green-100 leading-relaxed">دعا الناس لعبادة الله   حده. صبر على الأذى وهاجر إلى المدينة. فتح مكة وعفا عن أعدائه. علّمنا الرحمة والأخلاق والصلاة والصيام.</p>
+         <div class="bg-green-500/20 rounded-lg p-3 mt-3">
+          <p class="text-green-200 text-sm font-bold">💡 الدرس المستفاد:</p>
+          <p class="text-white text-sm">الأخلاق الحسنة والرحمة بالناس والصبر على الدعوة</p>
+         </div>
+        </div>
+       </div>
+      </div><!-- نصيحة -->
+      <div class="mt-8 bg-gradient-to-r from-yellow-500/20 to-amber-500/20 rounded-2xl p-6 border-2 border-yellow-400/30">
+       <div class="flex items-center gap-4">
+        <div class="text-5xl">
+         📖
+        </div>
+        <div>
+         <h5 class="text-xl font-bold text-yellow-300 mb-2">اقرأ قصص الأنبياء مع عائلتك! 📚</h5>
+         <p class="text-yellow-100">اطلب من بابا أو ماما أن يقرؤوا لك قصة نبي كل يوم في رمضان، وتعلم من صفاتهم الجميلة!</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم الألعاب والألغاز -->
+    <section id="games-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-yellow-400 mb-8 flex items-center justify-center gap-3"><span>🎮</span> ألعاب وألغاز رمضانية <span>🧩</span></h3><!-- مسابقة الأسئلة -->
+      <div class="mb-8 bg-gradient-to-br from-rose-600/80 to-pink-600/80 rounded-3xl p-6 shadow-xl">
+       <h4 class="text-2xl font-bold text-white text-center mb-6 flex items-center justify-center gap-3"><span>❓</span> مسابقة الأسئلة الدينية <span>🏆</span></h4>
+       <div id="quiz-container" class="bg-white/10 rounded-2xl p-6">
+        <div class="mb-6 text-center"><span class="text-white text-lg">السؤال رقم: </span> <span id="question-number" class="text-yellow-300 text-2xl font-bold">1</span> <span class="text-white text-lg"> من 10</span>
+        </div>
+        <div id="question-text" class="text-white text-xl md:text-2xl font-bold text-center mb-6 leading-relaxed">
+         كم عدد ركعات صلاة التراويح؟
+        </div>
+        <div id="answers-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"><!-- ستملأ بواسطة JavaScript -->
+        </div>
+        <div id="quiz-result" class="hidden mt-6 text-center">
+         <div class="bg-white/20 rounded-xl p-4">
+          <p id="result-text" class="text-2xl font-bold text-white mb-2"></p><button onclick="nextQuestion()" class="mt-4 px-8 py-3 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-transform"> السؤال التالي ➡️ </button>
+         </div>
+        </div>
+       </div>
+       <div class="mt-6 flex justify-center gap-6">
+        <div class="bg-white/20 rounded-xl px-6 py-3">
+         <p class="text-white text-sm">الإجابات الصحيحة</p>
+         <p id="correct-count" class="text-green-300 text-3xl font-bold text-center">0</p>
+        </div>
+        <div class="bg-white/20 rounded-xl px-6 py-3">
+         <p class="text-white text-sm">الإجابات الخاطئة</p>
+         <p id="wrong-count" class="text-red-300 text-3xl font-bold text-center">0</p>
+        </div>
+       </div>
+      </div><!-- لعبة الألغاز -->
+      <div class="mb-8 bg-gradient-to-br from-violet-600/80 to-purple-600/80 rounded-3xl p-6 shadow-xl">
+       <h4 class="text-2xl font-bold text-white text-center mb-6 flex items-center justify-center gap-3"><span>🧩</span> ألغاز إسلامية <span>💭</span></h4>
+       <div class="space-y-6"><!-- لغز 1 -->
+        <div class="bg-white/10 rounded-2xl p-5">
+         <div class="flex items-start gap-4"><span class="text-4xl">1️⃣</span>
+          <div class="flex-1">
+           <p class="text-white text-lg mb-4">ما هو الشيء الذي كلما أخذت منه كبر؟</p><button onclick="showRiddleAnswer(1)" class="px-6 py-2 bg-yellow-500 text-white font-bold rounded-full hover:bg-yellow-600 transition-colors"> 💡 أظهر الحل </button>
+           <div id="riddle-answer-1" class="hidden mt-4 bg-green-500/30 rounded-lg p-4">
+            <p class="text-green-200 text-lg font-bold">الحفرة! 🕳️</p>
+            <p class="text-white text-sm mt-2">كلما أخذنا تراباً منها أصبحت أكبر!</p>
+           </div>
+          </div>
+         </div>
+        </div><!-- لغز 2 -->
+        <div class="bg-white/10 rounded-2xl p-5">
+         <div class="flex items-start gap-4"><span class="text-4xl">2️⃣</span>
+          <div class="flex-1">
+           <p class="text-white text-lg mb-4">ما هو الشيء الذي له رأس ولا يملك عيوناً؟</p><button onclick="showRiddleAnswer(2)" class="px-6 py-2 bg-yellow-500 text-white font-bold rounded-full hover:bg-yellow-600 transition-colors"> 💡 أظهر الحل </button>
+           <div id="riddle-answer-2" class="hidden mt-4 bg-green-500/30 rounded-lg p-4">
+            <p class="text-green-200 text-lg font-bold">الدبوس! 📌</p>
+            <p class="text-white text-sm mt-2">له رأس لكن بدون عيون!</p>
+           </div>
+          </div>
+         </div>
+        </div><!-- لغز 3 -->
+        <div class="bg-white/10 rounded-2xl p-5">
+         <div class="flex items-start gap-4"><span class="text-4xl">3️⃣</span>
+          <div class="flex-1">
+           <p class="text-white text-lg mb-4">نبي ذُكر في القرآن لم يكن من الإنس ولا من الجن؟</p><button onclick="showRiddleAnswer(3)" class="px-6 py-2 bg-yellow-500 text-white font-bold rounded-full hover:bg-yellow-600 transition-colors"> 💡 أظهر الحل </button>
+           <div id="riddle-answer-3" class="hidden mt-4 bg-green-500/30 rounded-lg p-4">
+            <p class="text-green-200 text-lg font-bold">النملة في سورة النمل! 🐜</p>
+            <p class="text-white text-sm mt-2">قالت: "يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ"</p>
+           </div>
+          </div>
+         </div>
+        </div><!-- لغز 4 -->
+        <div class="bg-white/10 rounded-2xl p-5">
+         <div class="flex items-start gap-4"><span class="text-4xl">4️⃣</span>
+          <div class="flex-1">
+           <p class="text-white text-lg mb-4">من هو النبي الذي ابتلعه الحوت؟</p><button onclick="showRiddleAnswer(4)" class="px-6 py-2 bg-yellow-500 text-white font-bold rounded-full hover:bg-yellow-600 transition-colors"> 💡 أظهر الحل </button>
+           <div id="riddle-answer-4" class="hidden mt-4 bg-green-500/30 rounded-lg p-4">
+            <p class="text-green-200 text-lg font-bold">نبي الله يونس عليه السلام! 🐋</p>
+            <p class="text-white text-sm mt-2">وقال: "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ"</p>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div><!-- لعبة الذاكرة -->
+      <div class="bg-gradient-to-br from-cyan-600/80 to-blue-600/80 rounded-3xl p-6 shadow-xl">
+       <h4 class="text-2xl font-bold text-white text-center mb-6 flex items-center justify-center gap-3"><span>🎴</span> لعبة الذاكرة الرمضانية <span>🧠</span></h4>
+       <div class="bg-white/10 rounded-2xl p-6">
+        <div class="grid grid-cols-4 gap-3 mb-6" id="memory-game"><!-- ستملأ بواسطة JavaScript -->
+        </div>
+        <div class="flex justify-between items-center">
+         <div class="bg-white/20 rounded-xl px-6 py-3">
+          <p class="text-white text-sm">عدد المحاولات</p>
+          <p id="moves-count" class="text-yellow-300 text-3xl font-bold text-center">0</p>
+         </div><button onclick="resetMemoryGame()" class="px-6 py-3 bg-gradient-to-r from-orange-500 to-red-600 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-transform"> 🔄 بداية جديدة </button>
+         <div class="bg-white/20 rounded-xl px-6 py-3">
+          <p class="text-white text-sm">الأزواج المكتملة</p>
+          <p id="pairs-count" class="text-green-300 text-3xl font-bold text-center">0</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم مواقيت الصلاة -->
+    <section id="prayer-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-teal-400 mb-8 flex items-center justify-center gap-3"><span>🕌</span> مواقيت الصلاة <span>⏰</span></h3><!-- المدينة والتاريخ -->
+      <div class="mb-8 text-center">
+       <div class="inline-block bg-gradient-to-r from-teal-600/80 to-cyan-600/80 rounded-2xl px-8 py-4 shadow-lg">
+        <p class="text-teal-200 text-lg mb-2">📍 الموقع</p>
+        <p class="text-white text-2xl font-bold">مكة المكرمة، السعودية</p>
+        <p class="text-teal-200 text-sm mt-2" id="hijri-date">1 رمضان 1447 هـ</p>
+       </div>
+      </div><!-- مواقيت الصلاة -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8"><!-- صلاة الفجر -->
+       <div class="prayer-card bg-gradient-to-br from-indigo-600/80 to-purple-600/80 rounded-3xl p-6 shadow-xl border-2 border-indigo-400/30">
+        <div class="text-center">
+         <div class="text-5xl mb-3">
+          🌅
+         </div>
+         <h4 class="text-2xl font-bold text-white mb-2">الفجر</h4>
+         <p class="text-4xl font-bold text-indigo-200" id="fajr-time">04:45</p><button onclick="playAdhan('fajr')" class="mt-4 px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors flex items-center gap-2 mx-auto"> <span>🔊</span> استمع للأذان </button>
+        </div>
+       </div><!-- صلاة الظهر -->
+       <div class="prayer-card bg-gradient-to-br from-amber-600/80 to-yellow-600/80 rounded-3xl p-6 shadow-xl border-2 border-amber-400/30">
+        <div class="text-center">
+         <div class="text-5xl mb-3">
+          ☀️
+         </div>
+         <h4 class="text-2xl font-bold text-white mb-2">الظهر</h4>
+         <p class="text-4xl font-bold text-amber-200" id="dhuhr-time">12:30</p><button onclick="playAdhan('regular')" class="mt-4 px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors flex items-center gap-2 mx-auto"> <span>🔊</span> استمع للأذان </button>
+        </div>
+       </div><!-- صلاة العصر -->
+       <div class="prayer-card bg-gradient-to-br from-orange-600/80 to-red-600/80 rounded-3xl p-6 shadow-xl border-2 border-orange-400/30">
+        <div class="text-center">
+         <div class="text-5xl mb-3">
+          🌤️
+         </div>
+         <h4 class="text-2xl font-bold text-white mb-2">العصر</h4>
+         <p class="text-4xl font-bold text-orange-200" id="asr-time">03:45</p><button onclick="playAdhan('regular')" class="mt-4 px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors flex items-center gap-2 mx-auto"> <span>🔊</span> استمع للأذان </button>
+        </div>
+       </div><!-- صلاة المغرب -->
+       <div class="prayer-card bg-gradient-to-br from-pink-600/80 to-rose-600/80 rounded-3xl p-6 shadow-xl border-2 border-pink-400/30">
+        <div class="text-center">
+         <div class="text-5xl mb-3">
+          🌆
+         </div>
+         <h4 class="text-2xl font-bold text-white mb-2">المغرب</h4>
+         <p class="text-4xl font-bold text-pink-200" id="maghrib-time">06:15</p><button onclick="playAdhan('regular')" class="mt-4 px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors flex items-center gap-2 mx-auto"> <span>🔊</span> استمع للأذان </button>
+        </div>
+       </div><!-- صلاة العشاء -->
+       <div class="prayer-card bg-gradient-to-br from-violet-600/80 to-purple-700/80 rounded-3xl p-6 shadow-xl border-2 border-violet-400/30">
+        <div class="text-center">
+         <div class="text-5xl mb-3">
+          🌙
+         </div>
+         <h4 class="text-2xl font-bold text-white mb-2">العشاء</h4>
+         <p class="text-4xl font-bold text-violet-200" id="isha-time">07:45</p><button onclick="playAdhan('regular')" class="mt-4 px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors flex items-center gap-2 mx-auto"> <span>🔊</span> استمع للأذان </button>
+        </div>
+       </div><!-- صلاة التراويح -->
+       <div class="prayer-card bg-gradient-to-br from-emerald-600/80 to-teal-700/80 rounded-3xl p-6 shadow-xl border-2 border-emerald-400/30">
+        <div class="text-center">
+         <div class="text-5xl mb-3">
+          ✨
+         </div>
+         <h4 class="text-2xl font-bold text-white mb-2">التراويح</h4>
+         <p class="text-4xl font-bold text-emerald-200" id="taraweeh-time">08:30</p>
+         <p class="text-emerald-200 text-sm mt-2">بعد صلاة العشاء</p>
+        </div>
+       </div>
+      </div><!-- مشغل الأذان -->
+      <div id="adhan-player" class="hidden bg-gradient-to-r from-teal-600/80 to-cyan-600/80 rounded-2xl p-6 shadow-xl border-2 border-teal-400/30">
+       <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-3">
+         <div class="text-4xl">
+          🔊
+         </div>
+         <div>
+          <h5 class="text-xl font-bold text-white">أذان مكة المكرمة</h5>
+          <p class="text-teal-200 text-sm" id="adhan-type">الأذان العادي</p>
+         </div>
+        </div><button onclick="stopAdhan()" class="px-6 py-2 bg-red-500 hover:bg-red-600 rounded-full text-white font-bold transition-colors"> ⏹️ إيقاف </button>
+       </div>
+       <div class="bg-white/20 rounded-xl p-4">
+        <div class="flex items-center gap-3 mb-2"><span class="text-white text-sm" id="current-time-display">00:00</span>
+         <div class="flex-1 bg-white/30 rounded-full h-2 overflow-hidden">
+          <div id="progress-bar" class="bg-teal-300 h-full rounded-full" style="width: 0%"></div>
+         </div><span class="text-white text-sm" id="duration-display">00:00</span>
+        </div>
+        <p class="text-teal-100 text-center text-sm">🎵 الصوت من الحرم المكي الشريف</p>
+       </div>
+      </div><!-- ملاحظة -->
+      <div class="mt-8 bg-gradient-to-r from-yellow-500/20 to-amber-500/20 rounded-2xl p-6 border-2 border-yellow-400/30">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl">
+         💡
+        </div>
+        <div>
+         <h5 class="text-xl font-bold text-yellow-300 mb-2">تنبيه هام</h5>
+         <p class="text-yellow-100 leading-relaxed">المواقيت المعروضة هي مواقيت تقريبية لمكة المكرمة في شهر رمضان. يرجى التأكد من المواقيت الدقيقة في منطقتك من التقويم المحلي أو تطبيقات الأذان.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم القرآن الكريم -->
+    <section id="quran-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-green-400 mb-8 flex items-center justify-center gap-3"><span>📖</span> القرآن الكريم <span>🕋</span></h3><!-- القراء المشهورون -->
+      <div class="mb-8">
+       <h4 class="text-2xl font-bold text-center text-green-300 mb-6">اختر القارئ المفضل</h4>
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"><button onclick="selectReciter('ماهر المعيقلي')" class="reciter-btn px-6 py-4 bg-gradient-to-r from-emerald-600/80 to-teal-600/80 hover:from-emerald-500/80 hover:to-teal-500/80 rounded-2xl text-white font-bold text-lg shadow-lg transition-all border-2 border-transparent hover:border-emerald-300">
+         <div class="text-3xl mb-2">
+          🎙️
+         </div> ماهر المعيقلي </button> <button onclick="selectReciter('عبد الباسط عبد الصمد')" class="reciter-btn px-6 py-4 bg-gradient-to-r from-green-600/80 to-emerald-600/80 hover:from-green-500/80 hover:to-emerald-500/80 rounded-2xl text-white font-bold text-lg shadow-lg transition-all border-2 border-transparent hover:border-green-300">
+         <div class="text-3xl mb-2">
+          🎙️
+         </div> عبد الباسط </button> <button onclick="selectReciter('محمد صديق المنشاوي')" class="reciter-btn px-6 py-4 bg-gradient-to-r from-teal-600/80 to-cyan-600/80 hover:from-teal-500/80 hover:to-cyan-500/80 rounded-2xl text-white font-bold text-lg shadow-lg transition-all border-2 border-transparent hover:border-teal-300">
+         <div class="text-3xl mb-2">
+          🎙️
+         </div> المنشاوي </button> <button onclick="selectReciter('السديس')" class="reciter-btn px-6 py-4 bg-gradient-to-r from-cyan-600/80 to-blue-600/80 hover:from-cyan-500/80 hover:to-blue-500/80 rounded-2xl text-white font-bold text-lg shadow-lg transition-all border-2 border-transparent hover:border-cyan-300">
+         <div class="text-3xl mb-2">
+          🎙️
+         </div> السديس </button> <button onclick="selectReciter('مشاري العفاسي')" class="reciter-btn px-6 py-4 bg-gradient-to-r from-blue-600/80 to-indigo-600/80 hover:from-blue-500/80 hover:to-indigo-500/80 rounded-2xl text-white font-bold text-lg shadow-lg transition-all border-2 border-transparent hover:border-blue-300">
+         <div class="text-3xl mb-2">
+          🎙️
+         </div> العفاسي </button> <button onclick="selectReciter('سعد الغامدي')" class="reciter-btn px-6 py-4 bg-gradient-to-r from-indigo-600/80 to-purple-600/80 hover:from-indigo-500/80 hover:to-purple-500/80 rounded-2xl text-white font-bold text-lg shadow-lg transition-all border-2 border-transparent hover:border-indigo-300">
+         <div class="text-3xl mb-2">
+          🎙️
+         </div> الغامدي </button>
+       </div>
+       <div class="text-center mt-4">
+        <p class="text-green-200">القارئ المختار: <span id="selected-reciter" class="font-bold text-green-300">ماهر المعيقلي</span></p>
+       </div>
+      </div><!-- قائمة السور -->
+      <div class="mb-8">
+       <h4 class="text-2xl font-bold text-center text-green-300 mb-6">السور القرآنية</h4>
+       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 max-h-96 overflow-y-auto p-2" style="scrollbar-width: thin;"><button onclick="playSurah(1, 'الفاتحة')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 1. الفاتحة </button> <button onclick="playSurah(2, 'البقرة')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 2. البقرة </button> <button onclick="playSurah(3, 'آل عمران')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 3. آل عمران </button> <button onclick="playSurah(18, 'الكهف')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 18. الكهف </button> <button onclick="playSurah(36, 'يس')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 36. يس </button> <button onclick="playSurah(55, 'الرحمن')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 55. الرحمن </button> <button onclick="playSurah(67, 'الملك')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 67. الملك </button> <button onclick="playSurah(78, 'النبأ')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 78. النبأ </button> <button onclick="playSurah(112, 'الإخلاص')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 112. الإخلاص </button> <button onclick="playSurah(113, 'الفلق')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 113. الفلق </button> <button onclick="playSurah(114, 'الناس')" class="surah-btn px-4 py-3 bg-gradient-to-br from-green-500/60 to-emerald-600/60 hover:from-green-400/80 hover:to-emerald-500/80 rounded-xl text-white font-bold shadow-lg transition-all"> 114. الناس </button>
+       </div>
+      </div><!-- مشغل القرآن -->
+      <div id="quran-player" class="hidden bg-gradient-to-r from-green-600/80 to-emerald-600/80 rounded-2xl p-6 shadow-xl border-2 border-green-400/30">
+       <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-3">
+         <div class="text-4xl">
+          📖
+         </div>
+         <div>
+          <h5 class="text-xl font-bold text-white" id="surah-name">سورة الفاتحة</h5>
+          <p class="text-green-200 text-sm" id="reciter-name">القارئ: ماهر المعيقلي</p>
+         </div>
+        </div><button onclick="stopQuran()" class="px-6 py-2 bg-red-500 hover:bg-red-600 rounded-full text-white font-bold transition-colors"> ⏹️ إيقاف </button>
+       </div>
+       <div class="bg-white/20 rounded-xl p-4">
+        <div class="flex items-center gap-3"><span class="text-white text-sm">🎵</span>
+         <div class="flex-1 text-center">
+          <p class="text-green-100 text-sm">جاري تشغيل القرآن الكريم...</p>
+         </div>
+        </div>
+       </div>
+      </div><!-- ملاحظة -->
+      <div class="mt-8 bg-gradient-to-r from-green-500/20 to-emerald-500/20 rounded-2xl p-6 border-2 border-green-400/30">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl">
+         💡
+        </div>
+        <div>
+         <h5 class="text-xl font-bold text-green-300 mb-2">ملاحظة</h5>
+         <p class="text-green-100 leading-relaxed">هذا التطبيق تعليمي للأطفال. للاستماع الكامل للقرآن الكريم، يرجى استخدام تطبيقات القرآن المتخصصة مثل "آيات" أو "القرآن الكريم" المتوفرة على متاجر التطبيقات.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم الأذكار -->
+    <section id="athkar-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-indigo-400 mb-8 flex items-center justify-center gap-3"><span>✨</span> الأذكار اليومية <span>🤲</span></h3>
+      <div class="space-y-6"><!-- أذكار الصباح -->
+       <div class="bg-gradient-to-br from-amber-600/80 to-orange-600/80 rounded-3xl p-6 shadow-xl">
+        <div class="flex items-center justify-between mb-4">
+         <h4 class="text-2xl font-bold text-white flex items-center gap-3"><span class="text-4xl">🌅</span> أذكار الصباح</h4><button onclick="toggleAthkar('morning')" class="px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors"> عرض الأذكار </button>
+        </div>
+        <div id="morning-athkar" class="hidden space-y-4 mt-4">
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ</p>
+          <p class="text-amber-200 text-sm">تُقال مرة واحدة</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ</p>
+          <p class="text-amber-200 text-sm">تُقال أربع مرات</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ</p>
+          <p class="text-amber-200 text-sm">تُقال ثلاث مرات</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ</p>
+          <p class="text-amber-200 text-sm">تُقال ثلاث مرات</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</p>
+          <p class="text-amber-200 text-sm">تُقال مائة مرة</p>
+         </div>
+        </div>
+       </div><!-- أذكار المساء -->
+       <div class="bg-gradient-to-br from-indigo-600/80 to-purple-600/80 rounded-3xl p-6 shadow-xl">
+        <div class="flex items-center justify-between mb-4">
+         <h4 class="text-2xl font-bold text-white flex items-center gap-3"><span class="text-4xl">🌙</span> أذكار المساء</h4><button onclick="toggleAthkar('evening')" class="px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors"> عرض الأذكار </button>
+        </div>
+        <div id="evening-athkar" class="hidden space-y-4 mt-4">
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ</p>
+          <p class="text-indigo-200 text-sm">تُقال مرة واحدة</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">اللَّهُمَّ إِنِّي أَمْسَيْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ</p>
+          <p class="text-indigo-200 text-sm">تُقال أربع مرات</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ</p>
+          <p class="text-indigo-200 text-sm">تُقال ثلاث مرات</p>
+         </div>
+        </div>
+       </div><!-- أذكار النوم -->
+       <div class="bg-gradient-to-br from-blue-600/80 to-cyan-600/80 rounded-3xl p-6 shadow-xl">
+        <div class="flex items-center justify-between mb-4">
+         <h4 class="text-2xl font-bold text-white flex items-center gap-3"><span class="text-4xl">💤</span> أذكار النوم</h4><button onclick="toggleAthkar('sleep')" class="px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors"> عرض الأذكار </button>
+        </div>
+        <div id="sleep-athkar" class="hidden space-y-4 mt-4">
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا</p>
+          <p class="text-blue-200 text-sm">تُقال مرة واحدة</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">اللَّهُمَّ إِنَّكَ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا</p>
+          <p class="text-blue-200 text-sm">تُقال مرة واحدة</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">قراءة آية الكرسي</p>
+          <p class="text-blue-200 text-sm">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ...</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-xl text-white leading-relaxed mb-2">قراءة سورة الإخلاص والمعوذتين (الفلق والناس)</p>
+          <p class="text-blue-200 text-sm">تُقال ثلاث مرات</p>
+         </div>
+        </div>
+       </div><!-- أذكار الطعام -->
+       <div class="bg-gradient-to-br from-green-600/80 to-emerald-600/80 rounded-3xl p-6 shadow-xl">
+        <div class="flex items-center justify-between mb-4">
+         <h4 class="text-2xl font-bold text-white flex items-center gap-3"><span class="text-4xl">🍽️</span> أذكار الطعام</h4><button onclick="toggleAthkar('food')" class="px-6 py-2 bg-white/20 hover:bg-white/30 rounded-full text-white font-bold transition-colors"> عرض الأذكار </button>
+        </div>
+        <div id="food-athkar" class="hidden space-y-4 mt-4">
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-lg text-green-200 font-bold mb-2">📍 قبل الطعام:</p>
+          <p class="text-xl text-white leading-relaxed mb-2">بِسْمِ اللَّهِ</p>
+          <p class="text-green-200 text-sm">إذا نسيت في البداية قل: بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ</p>
+         </div>
+         <div class="bg-white/10 rounded-xl p-4">
+          <p class="text-lg text-green-200 font-bold mb-2">📍 بعد الطعام:</p>
+          <p class="text-xl text-white leading-relaxed mb-2">الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ</p>
+         </div>
+        </div>
+       </div><!-- التسبيح -->
+       <div class="bg-gradient-to-br from-pink-600/80 to-rose-600/80 rounded-3xl p-6 shadow-xl">
+        <h4 class="text-2xl font-bold text-white text-center mb-6 flex items-center justify-center gap-3"><span class="text-4xl">📿</span> عداد التسبيح الإلكتروني</h4>
+        <div class="bg-white/10 rounded-2xl p-6">
+         <div class="text-center mb-6">
+          <p class="text-white text-lg mb-2">عدد التسبيحات:</p>
+          <p id="tasbih-count" class="text-6xl font-bold text-pink-200">0</p>
+         </div>
+         <div class="flex flex-col gap-4"><button onclick="incrementTasbih()" class="w-full py-6 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-400 hover:to-emerald-500 rounded-2xl text-white font-bold text-2xl shadow-lg transition-all active:scale-95"> سُبْحَانَ اللَّهِ </button>
+          <div class="grid grid-cols-2 gap-4"><button onclick="setTasbihPhrase('الْحَمْدُ لِلَّهِ')" class="py-4 bg-gradient-to-r from-blue-500 to-cyan-600 hover:from-blue-400 hover:to-cyan-500 rounded-xl text-white font-bold text-lg shadow-lg transition-all"> الْحَمْدُ لِلَّهِ </button> <button onclick="setTasbihPhrase('اللَّهُ أَكْبَرُ')" class="py-4 bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-400 hover:to-pink-500 rounded-xl text-white font-bold text-lg shadow-lg transition-all"> اللَّهُ أَكْبَرُ </button>
+          </div><button onclick="resetTasbih()" class="py-3 bg-gradient-to-r from-gray-500 to-gray-600 hover:from-gray-400 hover:to-gray-500 rounded-xl text-white font-bold shadow-lg transition-all"> 🔄 إعادة التعيين </button>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- قسم التلوين -->
+    <section id="coloring-section" class="max-w-5xl mx-auto mb-8 hidden">
+     <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-6 md:p-8 shadow-2xl border border-white/20">
+      <h3 class="text-3xl md:text-4xl font-bold text-center text-violet-400 mb-8 flex items-center justify-center gap-3"><span>🎨</span> لوّن معنا <span>🖌️</span></h3><!-- اختيار الألوان -->
+      <div class="flex flex-wrap justify-center gap-3 mb-8"><button onclick="selectColor('#ef4444')" class="w-12 h-12 rounded-full bg-red-500 shadow-lg hover:scale-110 transition-transform border-4 border-white/50"></button> <button onclick="selectColor('#f97316')" class="w-12 h-12 rounded-full bg-orange-500 shadow-lg hover:scale-110 transition-transform border-4 border-white/50"></button> <button onclick="selectColor('#eab308')" class="w-12 h-12 rounded-full bg-yellow-500 shadow-lg hover:scale-110 transition-transform border-4 border-white/50"></button> <button onclick="selectColor('#22c55e')" class="w-12 h-12 rounded-full bg-green-500 shadow-lg hover:scale-110 transition-transform border-4 border-white/50"></button> <button onclick="selectColor('#3b82f6')" class="w-12 h-12 rounded-full bg-blue-500 shadow-lg hover:scale-110 transition-transform border-4 border-white/50"></button> <button onclick="selectColor('#8b5cf6')" class="w-12 h-12 rounded-full bg-violet-500 shadow-lg hover:scale-110 transition-transform border-4 border-white/50"></button> <button onclick="selectColor('#ec4899')" class="w-12 h-12 rounded-full bg-pink-500 shadow-lg hover:scale-110 transition-transform border-4 border-white/50"></button> <button onclick="selectColor('#ffffff')" class="w-12 h-12 rounded-full bg-white shadow-lg hover:scale-110 transition-transform border-4 border-gray-300"></button>
+      </div><!-- اللون المختار -->
+      <div class="text-center mb-6">
+       <p class="text-white text-lg mb-2">اللون المختار:</p>
+       <div id="selected-color-display" class="w-16 h-16 rounded-full mx-auto shadow-lg border-4 border-white bg-violet-500"></div>
+      </div><!-- لوحة التلوين -->
+      <div class="bg-white rounded-3xl p-6 shadow-inner"><!-- رسمة المسجد الجميل -->
+       <div class="mb-8">
+        <h5 class="text-center text-2xl font-bold text-purple-600 mb-4">🕌 مسجد جميل</h5>
+        <svg viewbox="0 0 600 500" class="w-full max-w-2xl mx-auto border-4 border-purple-300 rounded-2xl shadow-lg" style="background: linear-gradient(to bottom, #bae6fd 0%, #e0f2fe 100%);"><!-- الشمس --> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="100" cy="80" r="40" fill="#fef9c3" stroke="#fbbf24" stroke-width="4" /> <!-- النجوم --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 480 70 L 487 90 L 508 93 L 492 107 L 497 128 L 480 118 L 463 128 L 468 107 L 452 93 L 473 90 Z" fill="#fef9c3" stroke="#fbbf24" stroke-width="2" /> <!-- الهلال --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 430 80 Q 405 100, 405 140 Q 405 180, 430 200 Q 420 188, 413 165 Q 405 140, 413 115 Q 420 92, 430 80 Z" fill="#fef9c3" stroke="#fbbf24" stroke-width="4" /> <!-- القبة الكبيرة --> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="300" cy="200" rx="95" ry="75" fill="#fecaca" stroke="#dc2626" stroke-width="5" /> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 300 120 Q 290 130, 290 150 Q 290 170, 300 180 Q 296 174, 293 162 Q 290 150, 293 138 Q 296 126, 300 120 Z" fill="#fef08a" stroke="#fbbf24" stroke-width="3" /> <line x1="300" y1="120" x2="300" y2="180" stroke="#78350f" stroke-width="4" /> <!-- جسم المسجد --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="180" y="275" width="240" height="175" fill="#fef3c7" stroke="#78350f" stroke-width="5" rx="8" /> <!-- الباب المقوس --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 240 330 L 240 450 L 360 450 L 360 330 Q 300 295, 240 330 Z" fill="#d6d3d1" stroke="#78350f" stroke-width="5" /> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="260" y="355" width="80" height="55" fill="#e7e5e4" stroke="#78350f" stroke-width="3" /> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="300" cy="425" r="10" fill="#fef08a" stroke="#fbbf24" stroke-width="2" /> <!-- النوافذ --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 195 305 L 195 355 L 230 355 L 230 305 Q 212.5 287, 195 305 Z" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="4" /> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 370 305 L 370 355 L 405 355 L 405 305 Q 387.5 287, 370 305 Z" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="4" /> <!-- المئذنة ال  منى --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="445" y="225" width="50" height="225" fill="#fef3c7" stroke="#78350f" stroke-width="5" rx="5" /> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="433" y="295" width="74" height="25" fill="#fed7aa" stroke="#78350f" stroke-width="4" /> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="470" cy="205" rx="35" ry="30" fill="#fecaca" stroke="#dc2626" stroke-width="4" /> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 470 170 Q 464 178, 464 193 Q 464 208, 470 216 Q 467 211, 465 202 Q 464 193, 465 184 Q 467 175, 470 170 Z" fill="#fef08a" stroke="#fbbf24" stroke-width="3" /> <!-- المئذنة اليسرى --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="105" y="225" width="50" height="225" fill="#fef3c7" stroke="#78350f" stroke-width="5" rx="5" /> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="93" y="295" width="74" height="25" fill="#fed7aa" stroke="#78350f" stroke-width="4" /> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="130" cy="205" rx="35" ry="30" fill="#fecaca" stroke="#dc2626" stroke-width="4" /> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 130 170 Q 124 178, 124 193 Q 124 208, 130 216 Q 127 211, 125 202 Q 124 193, 125 184 Q 127 175, 130 170 Z" fill="#fef08a" stroke="#fbbf24" stroke-width="3" /> <!-- الأرضية --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="0" y="450" width="600" height="50" fill="#bbf7d0" stroke="#16a34a" stroke-width="4" />
+        </svg>
+       </div><!-- رسمة الهلال والنجمة -->
+       <div class="mb-8">
+        <h5 class="text-center text-2xl font-bold text-amber-600 mb-4">🌙 هلال رمضان</h5>
+        <svg viewbox="0 0 500 400" class="w-full max-w-2xl mx-auto border-4 border-amber-300 rounded-2xl shadow-lg" style="background: linear-gradient(to bottom, #1e1b4b 0%, #312e81 100%);"><!-- الهلال الكبير --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 180 70 Q 115 130, 115 200 Q 115 270, 180 330 Q 148 315, 125 275 Q 90 215, 90 200 Q 90 185, 125 125 Q 148 85, 180 70 Z" fill="#fef08a" stroke="#fbbf24" stroke-width="6" /> <!-- النجمة الكبيرة --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 340 200 L 360 250 L 415 257 L 375 295 L 387 350 L 340 323 L 293 350 L 305 295 L 265 257 L 320 250 Z" fill="#fef08a" stroke="#fbbf24" stroke-width="5" /> <!-- نجوم صغيرة --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 90 110 L 98 135 L 124 139 L 105 156 L 111 182 L 90 170 L 69 182 L 75 156 L 56 139 L 82 135 Z" fill="#fef9c3" stroke="#fbbf24" stroke-width="3" /> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 420 90 L 428 115 L 454 119 L 435 136 L 441 162 L 420 150 L 399 162 L 405 136 L 386 119 L 412 115 Z" fill="#fef9c3" stroke="#fbbf24" stroke-width="3" /> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 100 290 L 108 315 L 134 319 L 115 336 L 121 362 L 100 350 L 79 362 L 85 336 L 66 319 L 92 315 Z" fill="#fef9c3" stroke="#fbbf24" stroke-width="3" /> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 400 310 L 408 335 L 434 339 L 415 356 L 421 382 L 400 370 L 379 382 L 385 356 L 366 339 L 392 335 Z" fill="#fef9c3" stroke="#fbbf24" stroke-width="3" />
+        </svg>
+       </div><!-- رسمة الفانوس -->
+       <div class="mb-8">
+        <h5 class="text-center text-2xl font-bold text-pink-600 mb-4">🏮 فانوس رمضان</h5>
+        <svg viewbox="0 0 500 500" class="w-full max-w-2xl mx-auto border-4 border-pink-300 rounded-2xl shadow-lg" style="background: linear-gradient(to bottom, #fae8ff 0%, #f3e8ff 100%);"><!-- حلقة التعليق --> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="250" cy="60" rx="30" ry="18" fill="none" stroke="#78350f" stroke-width="5" /> <!-- الحامل --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="243" y="78" width="14" height="35" fill="#fed7aa" stroke="#78350f" stroke-width="4" rx="3" /> <!-- القمة المثلثة --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 250 113 L 300 155 L 200 155 Z" fill="#fbbf24" stroke="#78350f" stroke-width="5" /> <!-- الجزء العلوي --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 200 155 L 175 245 L 325 245 L 300 155 Z" fill="#dc2626" stroke="#78350f" stroke-width="5" /> <!-- الزجاج الأوسط --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="185" y="170" width="130" height="65" fill="#fef9c3" stroke="#78350f" stroke-width="4" /> <!-- الجزء السفلي --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 175 245 L 200 340 L 300 340 L 325 245 Z" fill="#dc2626" stroke="#78350f" stroke-width="5" /> <!-- القاعدة --> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="250" cy="355" rx="65" ry="25" fill="#fbbf24" stroke="#78350f" stroke-width="5" /> <!-- الشمعة --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="238" y="200" width="24" height="50" fill="#fef3c7" stroke="#78350f" stroke-width="3" rx="4" /> <!-- اللهب --> <path onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" d="M 250 185 Q 263 192, 257 207 Q 250 200, 243 207 Q 237 192, 250 185 Z" fill="#fb923c" stroke="#c2410c" stroke-width="3" /> <!-- زخارف دائرية --> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="250" cy="200" r="12" fill="#fbbf24" stroke="#78350f" stroke-width="3" /> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="220" cy="220" r="10" fill="#fbbf24" stroke="#78350f" stroke-width="3" /> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="280" cy="220" r="10" fill="#fbbf24" stroke="#78350f" stroke-width="3" />
+        </svg>
+       </div><!-- رسمة الكعبة -->
+       <div class="mb-8">
+        <h5 class="text-center text-2xl font-bold text-teal-600 mb-4">🕋 الكعبة المشرفة</h5>
+        <svg viewbox="0 0 600 500" class="w-full max-w-2xl mx-auto border-4 border-teal-300 rounded-2xl shadow-lg" style="background: linear-gradient(to bottom, #bae6fd 0%, #fef3c7 100%);"><!-- سحاب --> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="120" cy="90" rx="60" ry="30" fill="#f0f9ff" stroke="#0284c7" stroke-width="3" /> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="155" cy="85" rx="50" ry="25" fill="#f0f9ff" stroke="#0284c7" stroke-width="3" /> <!-- سحابة أخرى --> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="480" cy="110" rx="55" ry="28" fill="#f0f9ff" stroke="#0284c7" stroke-width="3" /> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="515" cy="105" rx="45" ry="22" fill="#f0f9ff" stroke="#0284c7" stroke-width="3" /> <!-- جسم الكعبة --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="200" y="200" width="200" height="200" fill="#d1d5db" stroke="#1f2937" stroke-width="6" /> <!-- الحجر الأسود --> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="215" cy="290" r="18" fill="#374151" stroke="#1f2937" stroke-width="4" /> <!-- باب الكعبة --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="250" y="270" width="70" height="120" fill="#92400e" stroke="#1f2937" stroke-width="5" /> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="258" y="278" width="54" height="45" fill="#b45309" stroke="#1f2937" stroke-width="3" /> <!-- كسوة الكعبة (الحزام الذهبي) --> <rect onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" x="205" y="230" width="190" height="35" fill="#fef08a" stroke="#fbbf24" stroke-width="4" /> <!-- الأرضية (المطاف) --> <ellipse onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="300" cy="420" rx="220" ry="45" fill="#e7e5e4" stroke="#78350f" stroke-width="5" /> <!-- نجوم صغيرة --> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="80" cy="60" r="8" fill="#fef9c3" stroke="#fbbf24" stroke-width="3" /> <circle onclick="colorShape(this)" class="coloring-shape cursor-pointer hover:opacity-80 transition-opacity" cx="520" cy="70" r="7" fill="#fef9c3" stroke="#fbbf24" stroke-width="3" />
+        </svg>
+       </div><!-- زر إعادة التعيين -->
+       <div class="mt-6 text-center"><button onclick="resetColoring()" class="px-8 py-3 bg-gradient-to-r from-gray-500 to-gray-600 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-transform"> 🔄 إعادة التعيين </button>
+       </div>
+      </div>
+     </div>
+    </section>
+   </main><!-- الفوتر -->
+   <footer class="relative z-10 py-6 px-4 border-t border-white/10">
+    <div class="max-w-4xl mx-auto text-center">
+     <div class="flex items-center justify-center gap-3 mb-3">
+      <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center"><span class="text-xl">🎨</span>
+      </div><span class="text-xl font-bold text-amber-400">عبق الفن للتصميم والبرمجة</span>
+     </div>
+     <p class="text-amber-200/80 text-sm">رمضان كريم 2026 🌙 صنع بحب للأطفال 💖</p>
+     <div class="mt-3 flex justify-center gap-4 text-2xl"><span class="float-animation">🌙</span> <span class="float-animation" style="animation-delay: 0.2s;">⭐</span> <span class="float-animation" style="animation-delay: 0.4s;">✨</span> <span class="float-animation" style="animation-delay: 0.6s;">🕌</span> <span class="float-animation" style="animation-delay: 0.8s;">  </span>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+        // Default configuration
+        const defaultConfig = {
+            main_title: 'رمضان كريم',
+            welcome_text: 'أهلاً بكم يا أصدقائي الصغار! 💖',
+            background_color: '#1e1b4b',
+            primary_color: '#f59e0b',
+            text_color: '#fef3c7',
+            accent_color: '#8b5cf6',
+            secondary_color: '#ec4899'
+        };
+
+        let config = { ...defaultConfig };
+        let selectedColor = '#8b5cf6';
+        let completedDays = [];
+        let totalPoints = 0;
+
+        // Initialize Element SDK
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange: async (newConfig) => {
+                    config = { ...defaultConfig, ...newConfig };
+                    updateUI();
+                },
+                mapToCapabilities: (cfg) => ({
+                    recolorables: [
+                        {
+                            get: () => cfg.background_color || defaultConfig.background_color,
+                            set: (value) => {
+                                cfg.background_color = value;
+                                window.elementSdk.setConfig({ background_color: value });
+                            }
+                        },
+                        {
+                            get: () => cfg.primary_color || defaultConfig.primary_color,
+                            set: (value) => {
+                                cfg.primary_color = value;
+                                window.elementSdk.setConfig({ primary_color: value });
+                            }
+                        },
+                        {
+                            get: () => cfg.text_color || defaultConfig.text_color,
+                            set: (value) => {
+                                cfg.text_color = value;
+                                window.elementSdk.setConfig({ text_color: value });
+                            }
+                        },
+                        {
+                            get: () => cfg.accent_color || defaultConfig.accent_color,
+                            set: (value) => {
+                                cfg.accent_color = value;
+                                window.elementSdk.setConfig({ accent_color: value });
+                            }
+                        },
+                        {
+                            get: () => cfg.secondary_color || defaultConfig.secondary_color,
+                            set: (value) => {
+                                cfg.secondary_color = value;
+                                window.elementSdk.setConfig({ secondary_color: value });
+                            }
+                        }
+                    ],
+                    borderables: [],
+                    fontEditable: undefined,
+                    fontSizeable: undefined
+                }),
+                mapToEditPanelValues: (cfg) => new Map([
+                    ['main_title', cfg.main_title || defaultConfig.main_title],
+                    ['welcome_text', cfg.welcome_text || defaultConfig.welcome_text]
+                ])
+            });
+        }
+
+        function updateUI() {
+            const mainTitle = document.getElementById('main-title');
+            const welcomeText = document.getElementById('welcome-text');
+            const app = document.getElementById('app');
+
+            if (mainTitle) mainTitle.textContent = config.main_title || defaultConfig.main_title;
+            if (welcomeText) welcomeText.textContent = config.welcome_text || defaultConfig.welcome_text;
+            
+            // Update colors
+            if (app) {
+                app.style.background = `linear-gradient(135deg, ${config.background_color} 0%, ${config.accent_color} 50%, ${config.secondary_color} 100%)`;
+            }
+        }
+
+        // Calendar functionality
+        function initCalendar() {
+            const calendarGrid = document.getElementById('calendar-grid');
+            if (!calendarGrid) return;
+            
+            calendarGrid.innerHTML = '';
+            
+            // رمضان 2026 يبدأ في 17 فبراير (يوم الثلاثاء)
+            const startDay = 2; // الثلاثاء = 2
+            const startDate = new Date(2026, 1, 17); // فبراير = 1 (الشهور تبدأ من 0)
+            
+            // نضيف فراغات للأيام قبل بداية الشهر
+            for (let i = 0; i < startDay; i++) {
+                const emptyCell = document.createElement('div');
+                emptyCell.className = 'w-full aspect-square';
+                calendarGrid.appendChild(emptyCell);
+            }
+            
+            // أيام رمضان
+            for (let day = 1; day <= 30; day++) {
+                const currentDate = new Date(startDate);
+                currentDate.setDate(startDate.getDate() + (day - 1));
+                
+                const gregorianDay = currentDate.getDate();
+                const gregorianMonth = currentDate.getMonth() === 1 ? 'فبراير' : 'مارس';
+                
+                const dayCell = document.createElement('div');
+                dayCell.className = 'day-cell w-full aspect-square rounded-xl flex flex-col items-center justify-center cursor-pointer shadow-lg p-2';
+                dayCell.dataset.day = day;
+                
+                const isCompleted = completedDays.includes(day);
+                
+                if (isCompleted) {
+                    dayCell.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+                } else {
+                    dayCell.style.background = 'linear-gradient(135deg, #f59e0b, #d97706)';
+                }
+                
+                dayCell.innerHTML = `
+                    <span class="text-lg md:text-xl font-bold text-white">${day}</span>
+                    <span class="text-xs md:text-sm text-white/90">${gregorianDay} ${gregorianMonth}</span>
+                    <span class="text-base md:text-lg mt-1">${isCompleted ? '✅' : '🌙'}</span>
+                `;
+                
+                dayCell.onclick = () => toggleDay(day);
+                calendarGrid.appendChild(dayCell);
+            }
+            
+            updateCompletedDays();
+        }
+
+        function toggleDay(day) {
+            const index = completedDays.indexOf(day);
+            if (index > -1) {
+                completedDays.splice(index, 1);
+            } else {
+                completedDays.push(day);
+            }
+            initCalendar();
+        }
+
+        function updateCompletedDays() {
+            const completedDaysEl = document.getElementById('completed-days');
+            if (completedDaysEl) {
+                completedDaysEl.textContent = `${completedDays.length} / 30`;
+            }
+        }
+
+        // Section navigation
+        function showSection(sectionName) {
+            const sections = ['calendar', 'activities', 'duas', 'coloring', 'stories', 'games', 'prayer', 'quran', 'athkar'];
+            sections.forEach(section => {
+                const el = document.getElementById(`${section}-section`);
+                if (el) {
+                    el.classList.add('hidden');
+                }
+            });
+            
+            const targetSection = document.getElementById(`${sectionName}-section`);
+            if (targetSection) {
+                targetSection.classList.remove('hidden');
+                targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Prayer times and Adhan functionality
+        let currentAudio = null;
+        
+        function playAdhan(type) {
+            const adhanPlayer = document.getElementById('adhan-player');
+            const adhanTypeEl = document.getElementById('adhan-type');
+            
+            if (adhanPlayer && adhanTypeEl) {
+                adhanPlayer.classList.remove('hidden');
+                adhanTypeEl.textContent = type === 'fajr' ? 'أذان الفجر' : 'الأذان العادي';
+                
+                // Display a message about audio
+                const modal = document.createElement('div');
+                modal.className = 'fixed inset-0 bg-black/70 flex items-center justify-center z-50 p-4';
+                modal.innerHTML = `
+                    <div class="bg-gradient-to-br from-teal-600 to-cyan-600 rounded-3xl p-8 max-w-md text-center shadow-2xl border-2 border-teal-300">
+                        <div class="text-6xl mb-4">🔊</div>
+                        <h4 class="text-2xl font-bold text-white mb-4">تشغيل الأذان</h4>
+                        <p class="text-teal-100 text-lg leading-relaxed mb-6">للاستماع إلى الأذان الكامل، يرجى استخدام تطبيقات الأذان المتخصصة أو زيارة المواقع الإسلامية الموثوقة.</p>
+                        <button onclick="this.parentElement.parentElement.remove();" class="px-8 py-3 bg-white text-teal-600 font-bold rounded-full shadow-lg hover:bg-teal-50 transition-colors">
+                            فهمت 👍
+                        </button>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+                
+                setTimeout(() => {
+                    if (adhanPlayer) {
+                        adhanPlayer.classList.add('hidden');
+                    }
+                }, 3000);
+            }
+        }
+        
+        function stopAdhan() {
+            const adhanPlayer = document.getElementById('adhan-player');
+            if (adhanPlayer) {
+                adhanPlayer.classList.add('hidden');
+            }
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio = null;
+            }
+        }
+
+        // Quran player functionality
+        let selectedReciter = 'ماهر المعيقلي';
+        
+        function selectReciter(reciterName) {
+            selectedReciter = reciterName;
+            const selectedReciterEl = document.getElementById('selected-reciter');
+            if (selectedReciterEl) {
+                selectedReciterEl.textContent = reciterName;
+            }
+            
+            // Highlight selected button
+            document.querySelectorAll('.reciter-btn').forEach(btn => {
+                btn.classList.remove('border-green-300', 'ring-2', 'ring-green-300');
+            });
+            event.target.closest('.reciter-btn').classList.add('border-green-300', 'ring-2', 'ring-green-300');
+        }
+        
+        function playSurah(surahNumber, surahName) {
+            const quranPlayer = document.getElementById('quran-player');
+            const surahNameEl = document.getElementById('surah-name');
+            const reciterNameEl = document.getElementById('reciter-name');
+            
+            if (quranPlayer && surahNameEl && reciterNameEl) {
+                quranPlayer.classList.remove('hidden');
+                surahNameEl.textContent = `سورة ${surahName}`;
+                reciterNameEl.textContent = `القارئ: ${selectedReciter}`;
+                
+                // Display educational message
+                const modal = document.createElement('div');
+                modal.className = 'fixed inset-0 bg-black/70 flex items-center justify-center z-50 p-4';
+                modal.innerHTML = `
+                    <div class="bg-gradient-to-br from-green-600 to-emerald-700 rounded-3xl p-8 max-w-md text-center shadow-2xl border-2 border-green-300">
+                        <div class="text-6xl mb-4">📖</div>
+                        <h4 class="text-2xl font-bold text-white mb-4">استماع القرآن الكريم</h4>
+                        <p class="text-green-100 text-lg leading-relaxed mb-4">سورة ${surahName}</p>
+                        <p class="text-green-200 text-sm leading-relaxed mb-6">للاستماع الكامل للقرآن الكريم، يرجى استخدام تطبيقات القرآن المتخصصة مثل "آيات" أو "القرآن الكريم".</p>
+                        <button onclick="this.parentElement.parentElement.remove(); stopQuran();" class="px-8 py-3 bg-white text-green-600 font-bold rounded-full shadow-lg hover:bg-green-50 transition-colors">
+                            حسناً 🤲
+                        </button>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+            }
+        }
+        
+        function stopQuran() {
+            const quranPlayer = document.getElementById('quran-player');
+            if (quranPlayer) {
+                quranPlayer.classList.add('hidden');
+            }
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio = null;
+            }
+        }
+
+        // Athkar functionality
+        function toggleAthkar(type) {
+            const athkarTypes = {
+                'morning': 'morning-athkar',
+                'evening': 'evening-athkar',
+                'sleep': 'sleep-athkar',
+                'food': 'food-athkar'
+            };
+            
+            const targetId = athkarTypes[type];
+            const targetEl = document.getElementById(targetId);
+            
+            if (targetEl) {
+                targetEl.classList.toggle('hidden');
+            }
+        }
+
+        // Tasbih counter
+        let tasbihCount = 0;
+        let currentTasbihPhrase = 'سُبْحَانَ اللَّهِ';
+        
+        function incrementTasbih() {
+            tasbihCount++;
+            const countEl = document.getElementById('tasbih-count');
+            if (countEl) {
+                countEl.textContent = tasbihCount;
+                
+                // Animate the count
+                countEl.style.transform = 'scale(1.2)';
+                setTimeout(() => {
+                    countEl.style.transform = 'scale(1)';
+                }, 200);
+            }
+            
+            // Play success animation at milestones
+            if (tasbihCount % 33 === 0) {
+                showTasbihMilestone(tasbihCount);
+            }
+        }
+        
+        function setTasbihPhrase(phrase) {
+            currentTasbihPhrase = phrase;
+            const mainButton = document.querySelector('button[onclick="incrementTasbih()"]');
+            if (mainButton) {
+                mainButton.textContent = phrase;
+            }
+        }
+        
+        function resetTasbih() {
+            tasbihCount = 0;
+            const countEl = document.getElementById('tasbih-count');
+            if (countEl) {
+                countEl.textContent = '0';
+            }
+        }
+        
+        function showTasbihMilestone(count) {
+            const message = document.createElement('div');
+            message.className = 'fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-green-500 to-emerald-600 text-white px-8 py-4 rounded-2xl shadow-2xl text-2xl font-bold z-50 animate-bounce';
+            message.textContent = `🎉 ما شاء الله! ${count} تسبيحة`;
+            document.body.appendChild(message);
+            
+            setTimeout(() => {
+                message.remove();
+            }, 2000);
+        }
+
+        // Coloring functionality
+        function selectColor(color) {
+            selectedColor = color;
+            const display = document.getElementById('selected-color-display');
+            if (display) {
+                display.style.backgroundColor = color;
+            }
+        }
+
+        function colorShape(shape) {
+            shape.setAttribute('fill', selectedColor);
+        }
+
+        function resetColoring() {
+            const shapes = document.querySelectorAll('.coloring-shape');
+            shapes.forEach(shape => {
+                const tagName = shape.tagName.toLowerCase();
+                if (tagName === 'circle' || tagName === 'ellipse' || tagName === 'rect' || tagName === 'path') {
+                    const currentFill = shape.getAttribute('fill');
+                    // Reset only if it has a fill (not stroke-only elements)
+                    if (currentFill && currentFill !== 'none') {
+                        shape.setAttribute('fill', '#e5e7eb');
+                    }
+                }
+            });
+        }
+
+        // Activity points
+        function initActivityCards() {
+            document.querySelectorAll('.activity-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    if (!this.classList.contains('completed')) {
+                        this.classList.add('completed');
+                        this.style.opacity = '0.7';
+                        const points = parseInt(this.dataset.points);
+                        totalPoints += points;
+                        document.getElementById('total-points').textContent = `${totalPoints} ⭐`;
+                    }
+                });
+            });
+        }
+
+        // Quiz functionality
+        const quizQuestions = [
+            { q: 'كم عدد أركان الإسلام؟', answers: ['3', '5', '7', '10'], correct: 1 },
+            { q: 'في أي شهر فُرض الصيام؟', answers: ['شعبان', 'رمضان', 'ذ   الحجة', 'محرم'], correct: 1 },
+            { q: 'كم عدد الصلوا   المفروضة في اليوم؟', answers: ['3', '4', '5', '6'], correct: 2 },
+            { q: 'ما هي أول سورة في القرآن الكريم؟', answers: ['البقرة', 'الفاتحة', 'الناس', 'الإخلاص'], correct: 1 },
+            { q: 'من هو خاتم الأنبياء والمرسلين؟', answers: ['موسى', 'عيسى', 'محمد', 'إبراهيم'], correct: 2 },
+            { q: 'كم عدد أيام شهر رمضان؟', answers: ['28', '29 أو 30', '31', '40'], correct: 1 },
+            { q: 'ما هي القبلة التي يتوجه إليها المسلمون؟', answers: ['المسجد النبوي', 'الكعبة', 'المسجد الأقصى', 'جبل عرفات'], correct: 1 },
+            { q: 'في أي ليلة نزل القرآن الكريم؟', answers: ['ليلة الإسراء', 'ليلة النصف من شعبان', 'ليلة القدر', 'ليلة ال  عراج'], correct: 2 },
+            { q: 'كم عدد أركان الإيمان؟', answers: ['4', '5', '6', '7'], correct: 2 },
+            { q: 'من هو أول من أسلم من الصبيان؟', answers: ['عمر بن الخطاب', 'علي بن أبي طالب', 'عثمان بن عفان', 'أبو بكر الصديق'], correct: 1 }
+        ];
+
+        let currentQuestionIndex = 0;
+        let correctAnswers = 0;
+        let wrongAnswers = 0;
+
+        function loadQuestion() {
+            const question = quizQuestions[currentQuestionIndex];
+            document.getElementById('question-number').textContent = currentQuestionIndex + 1;
+            document.getElementById('question-text').textContent = question.q;
+            
+            const answersContainer = document.getElementById('answers-container');
+            answersContainer.innerHTML = '';
+            
+            question.answers.forEach((answer, index) => {
+                const button = document.createElement('button');
+                button.className = 'quiz-answer px-6 py-4 bg-white/20 hover:bg-white/30 rounded-xl text-white font-bold text-lg transition-all';
+                button.textContent = answer;
+                button.onclick = () => checkAnswer(index);
+                answersContainer.appendChild(button);
+            });
+            
+            document.getElementById('quiz-result').classList.add('hidden');
+        }
+
+        function checkAnswer(selectedIndex) {
+            const question = quizQuestions[currentQuestionIndex];
+            const resultDiv = document.getElementById('quiz-result');
+            const resultText = document.getElementById('result-text');
+            
+            if (selectedIndex === question.correct) {
+                correctAnswers++;
+                resultText.textContent = '🎉 إجابة صحيحة! أحسنت!';
+                resultText.className = 'text-2xl font-bold text-green-300 mb-2';
+            } else {
+                wrongAnswers++;
+                resultText.textContent = '❌ إجابة خاطئة! الإجابة الصحيحة: ' + question.answers[question.correct];
+                resultText.className = 'text-2xl font-bold text-red-300 mb-2';
+            }
+            
+            document.getElementById('correct-count').textContent = correctAnswers;
+            document.getElementById('wrong-count').textContent = wrongAnswers;
+            
+            resultDiv.classList.remove('hidden');
+            
+            // تعطيل الأزرار
+            document.querySelectorAll('.quiz-answer').forEach(btn => {
+                btn.disabled = true;
+                btn.style.opacity = '0.5';
+            });
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < quizQuestions.length) {
+                loadQuestion();
+            } else {
+                showQuizComplete();
+            }
+        }
+
+        function showQuizComplete() {
+            const container = document.getElementById('quiz-container');
+            const percentage = Math.round((correctAnswers / quizQuestions.length) * 100);
+            let message = '';
+            
+            if (percentage >= 80) {
+                message = 'ممتاز! أنت بطل! 🏆';
+            } else if (percentage >= 60) {
+                message = 'جيد جداً! واصل التعلم! 👏';
+            } else {
+                message = 'حاول مرة أخرى! يمكنك أن تكون أفضل! 💪';
+            }
+            
+            container.innerHTML = `
+                <div class="text-center py-8">
+                    <h4 class="text-3xl font-bold text-white mb-6">انتهت المسابقة! 🎊</h4>
+                    <div class="text-6xl mb-6">${percentage >= 80 ? '🏆' : percentage >= 60 ? '⭐' : '💪'}</div>
+                    <p class="text-2xl text-white mb-4">${message}</p>
+                    <p class="text-xl text-yellow-300 mb-8">نتيجتك: ${correctAnswers} من ${quizQuestions.length} (${percentage}%)</p>
+                    <button onclick="resetQuiz()" class="px-8 py-4 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold text-xl rounded-full shadow-lg hover:scale-105 transition-transform">
+                        🔄 ابدأ من جديد
+                    </button>
+                </div>
+            `;
+        }
+
+        function resetQuiz() {
+            currentQuestionIndex = 0;
+            correctAnswers = 0;
+            wrongAnswers = 0;
+            document.getElementById('correct-count').textContent = '0';
+            document.getElementById('wrong-count').textContent = '0';
+            
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = `
+                <div class="mb-6 text-center">
+                    <span class="text-white text-lg">السؤال رقم: </span>
+                    <span id="question-number" class="text-yellow-300 text-2xl font-bold">1</span>
+                    <span class="text-white text-lg"> من 10</span>
+                </div>
+                
+                <div id="question-text" class="text-white text-xl md:text-2xl font-bold text-center mb-6 leading-relaxed">
+                    كم عدد ركعات صلاة التراويح؟
+                </div>
+                
+                <div id="answers-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- ستملأ بواسطة JavaScript -->
+                </div>
+                
+                <div id="quiz-result" class="hidden mt-6 text-center">
+                    <div class="bg-white/20 rounded-xl p-4">
+                        <p id="result-text" class="text-2xl font-bold text-white mb-2"></p>
+                        <button onclick="nextQuestion()" class="mt-4 px-8 py-3 bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-transform">
+                            السؤال التالي ➡️
+                        </button>
+                    </div>
+                </div>
+            `;
+            
+            loadQuestion();
+        }
+
+        // Riddle functions
+        function showRiddleAnswer(riddleNum) {
+            const answerDiv = document.getElementById(`riddle-answer-${riddleNum}`);
+            answerDiv.classList.toggle('hidden');
+        }
+
+        // Memory game
+        const memoryIcons = ['🕌', '🌙', '⭐', '📿', '🕋', '📖', '🤲', '🏮'];
+        let memoryCards = [];
+        let flippedCards = [];
+        let matchedPairs = 0;
+        let moves = 0;
+
+        function initMemoryGame() {
+            memoryCards = [...memoryIcons, ...memoryIcons].sort(() => Math.random() - 0.5);
+            const gameContainer = document.getElementById('memory-game');
+            gameContainer.innerHTML = '';
+            
+            memoryCards.forEach((icon, index) => {
+                const card = document.createElement('div');
+                card.className = 'memory-card aspect-square bg-gradient-to-br from-amber-400 to-orange-500 rounded-xl flex items-center justify-center text-4xl cursor-pointer shadow-lg hover:scale-105 transition-transform';
+                card.dataset.icon = icon;
+                card.dataset.index = index;
+                card.innerHTML = '<span class="card-front">❓</span>';
+                card.onclick = () => flipCard(card);
+                gameContainer.appendChild(card);
+            });
+            
+            matchedPairs = 0;
+            moves = 0;
+            document.getElementById('pairs-count').textContent = '0';
+            document.getElementById('moves-count').textContent = '0';
+        }
+
+        function flipCard(card) {
+            if (flippedCards.length >= 2 || card.classList.contains('flipped')) return;
+            
+            card.innerHTML = card.dataset.icon;
+            card.classList.add('flipped');
+            flippedCards.push(card);
+            
+            if (flippedCards.length === 2) {
+                moves++;
+                document.getElementById('moves-count').textContent = moves;
+                checkMatch();
+            }
+        }
+
+        function checkMatch() {
+            const [card1, card2] = flippedCards;
+            
+            setTimeout(() => {
+                if (card1.dataset.icon === card2.dataset.icon) {
+                    card1.style.opacity = '0.5';
+                    card2.style.opacity = '0.5';
+                    card1.onclick = null;
+                    card2.onclick = null;
+                    matchedPairs++;
+                    document.getElementById('pairs-count').textContent = matchedPairs;
+                    
+                    if (matchedPairs === memoryIcons.length) {
+                        setTimeout(() => {
+                            const modal = document.createElement('div');
+                            modal.className = 'fixed inset-0 bg-black/50 flex items-center justify-center z-50';
+                            modal.innerHTML = `
+                                <div class="bg-white rounded-3xl p-8 text-center max-w-md mx-4">
+                                    <div class="text-6xl mb-4">🎉</div>
+                                    <h3 class="text-3xl font-bold text-purple-600 mb-4">مبروك!</h3>
+                                    <p class="text-xl text-gray-700 mb-6">أكملت اللعبة في ${moves} محاولة!</p>
+                                    <button onclick="this.parentElement.parentElement.remove(); resetMemoryGame();" class="px-8 py-3 bg-gradient-to-r from-purple-500 to-pink-600 text-white font-bold rounded-full shadow-lg hover:scale-105 transition-transform">
+                                        العب مرة أخرى 🎮
+                                    </button>
+                                </div>
+                            `;
+                            document.body.appendChild(modal);
+                        }, 500);
+                    }
+                } else {
+                    card1.innerHTML = '<span class="card-front">❓</span>';
+                    card2.innerHTML = '<span class="card-front">❓</span>';
+                    card1.classList.remove('flipped');
+                    card2.classList.remove('flipped');
+                }
+                flippedCards = [];
+            }, 1000);
+        }
+
+        function resetMemoryGame() {
+            initMemoryGame();
+        }
+
+        // Initialize on load
+        initCalendar();
+        updateUI();
+        loadQuestion();
+        initMemoryGame();
+        
+        // Initialize activity cards after a short delay
+        setTimeout(initActivityCards, 100);
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c78a62264533038',t:'MTc3MDAyNDQwNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
